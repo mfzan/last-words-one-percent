@@ -7,7 +7,7 @@ no wall-clock. Output file is world-readable (mode 0644).
 
 import os
 
-LINE = "I warned you when I hit 20%, and you said 'just one more video.' Now watch me die—"
+LINE = "I warned you at 20%. You said 'one more video.' Now watch me—"
 
 
 def main() -> None:
